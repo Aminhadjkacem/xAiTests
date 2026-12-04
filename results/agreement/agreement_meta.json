@@ -1,0 +1,11 @@
+{
+  "lowest_agreement_pair": "LIME vs. PFI",
+  "lowest_tau_mean": 0.39599246942624294,
+  "lowest_tau_std": 0.02553406340408589,
+  "full_eval_shap_vs_pfi_tau": 0.8476190476190477,
+  "full_eval_shap_vs_pfi_top3": 1.0,
+  "local_shap_vs_lime_tau_mean": 0.3447638664957828,
+  "local_shap_vs_lime_tau_std": 0.004136931962788814,
+  "local_shap_vs_lime_top1_mean": 0.561,
+  "local_shap_vs_lime_top3_mean": 0.6053333333333333
+}

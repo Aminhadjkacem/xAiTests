@@ -1,0 +1,29 @@
+{
+  "k_curve": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    15,
+    20,
+    25,
+    31
+  ],
+  "k_highlight": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "n_global_eval": 6910,
+  "n_local_eval": 300,
+  "n_repetitions": 10,
+  "audc_interpretation": {
+    "audc_roc_auc": "Lower is better (faster predictive degradation)",
+    "audc_abs_delta_p": "Higher is better (larger probability shift earlier)"
+  }
+}

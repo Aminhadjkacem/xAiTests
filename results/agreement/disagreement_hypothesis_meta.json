@@ -1,0 +1,17 @@
+{
+  "n_active_features": 21,
+  "n_unused_zero_split_features": 10,
+  "unused_features": [
+    "NumTrades60Ever2DerogPubRec",
+    "NumTrades90Ever2DerogPubRec",
+    "MSinceOldestTradeOpen__special",
+    "MSinceMostRecentDelq__special",
+    "MSinceMostRecentInqexcl7days__special",
+    "NetFractionRevolvingBurden__special",
+    "NetFractionInstallBurden__special",
+    "NumRevolvingTradesWBalance__special",
+    "NumInstallTradesWBalance__special",
+    "NumBank2NatlTradesWHighUtilization__special"
+  ],
+  "corr_between_collinearity_and_lime_pfi_rank_diff_on_active": -0.30113833863505934
+}
